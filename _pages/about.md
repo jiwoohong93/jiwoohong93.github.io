@@ -20,15 +20,11 @@ redirect_from:
 # About Me
 
 <span class='anchor' id='about-me'></span>
-I am a Ph.D. candidate at the <strong>U-AIM (Artificial Intelligence & Machine Learning)</strong> Lab, KAIST (Korea Advanced Institute of Science and Technology), advised by Prof. [Chang D. Yoo](http://sanctusfactory.com/family.php).
+I am a Ph.D. candidate at the <strong>Artificial Intelligence & Machine Learning (U-AIM)</strong> Lab at KAIST (Korea Advanced Institute of Science and Technology), advised by Prof. [Chang D. Yoo](http://sanctusfactory.com/family.php).
 
-My primary research interests lie in the application of <strong>generative models for computer vision</strong>, with a recent focus on <strong>virtual try-on</strong> and multi-modal image/video editing.
+My research interests lie at the intersection of generative modeling, computer vision, and multimodal learning. My work spans visual generation and editing, cross-modal generation, and the analysis and enhancement of generative models. I have also explored the interplay between diffusion models and vision-language models (VLMs), as well as post-training methods for multimodal reasoning.
 
-If you want to know more about me, please refer to my
-<!-- CV Download Button -->
-<a href="images/cv.pdf" target="_blank" class="button is-link is-light is-medium mt-3">
-  CV.
-</a>
+My broader research interest is in advancing generative and multimodal foundation models, with an emphasis on improving their capabilities in generation, understanding, and reasoning.
 
 <!-- 
 My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
@@ -38,22 +34,159 @@ My research interest includes neural machine translation and computer vision. I 
 
 <span class='anchor' id='news'></span>
 
+<div id="news-list" markdown="1">
+
+- *Oct. 2026*: &nbsp; Recognized as an __Outstanding Reviewer__ for CVPR 2026.
+- *Sep. 2026*: &nbsp; One paper accepted to __NeurIPS 2026__.
+- *May 2026*: &nbsp; Recognized as a __Gold Reviewer__ for ICML 2026.
+- *May 2026*: &nbsp; One paper accepted to __ICML 2026__ (__Spotlight__).
+- *Feb. 2026*: &nbsp; One paper accepted to __CVPR 2026__.
+- *Jan. 2026*: &nbsp; One paper accepted to __ICLR 2026__.
+- *Jun. 2025*: &nbsp; Two papers accepted to __ICCV 2025__.
+- *May 2025*: &nbsp; One paper accepted to __ICML 2025__ (__Spotlight__).
 - *Feb. 2025*: &nbsp; One paper accepted to __CVPR 2025__.
 - *Oct. 2024*: &nbsp; __1st place winner__ of the '2nd Seoul National University Bundang Hospital (SNUBH) Datathon'.
 - *Jun. 2024*: &nbsp; Two papers accepted to __ECCV 2024__.
+
+</div>
+
+<!-- Only the 5 most recent news items are shown; older ones fold under the button. Add new items at the top of the list. -->
+<button id="news-toggle" style="display:none;background:none;border:1px solid #00369f;color:#00369f;border-radius:4px;padding:3px 12px;cursor:pointer;font-size:0.85em;">Show more ▼</button>
+
+<script>
+(function () {
+  var N = 5;
+  var btn = document.getElementById('news-toggle');
+  var older = Array.prototype.slice.call(document.querySelectorAll('#news-list li'), N);
+  var open = false;
+  if (!btn || older.length === 0) { return; }
+  function render() {
+    older.forEach(function (li) { li.style.display = open ? '' : 'none'; });
+    btn.textContent = open ? 'Show less ▲' : 'Show more ▼';
+  }
+  btn.style.display = 'inline-block';
+  btn.onclick = function () { open = !open; render(); };
+  render();
+})();
+</script>
 
 
 # Publications 
 
 <span class='anchor' id='publications'></span>
 
-[*] equal contribution
+[*] equal contribution &nbsp;·&nbsp; <i class="fas fa-star" style="color:#e6a700;"></i> selected publications
+
+
+<div class='paper-box'><div class='paper-box-image'><div class="badge">NeurIPS 2026</div><img src='images/neurips2026.png' alt="sym" width="100%"></div>
+<div class='paper-box-text' markdown="1">
+
+<i class="fas fa-star" style="color:#e6a700;" title="Selected publication"></i> [**C15**] [**Logit-Conditioned Diffusion Decoding for Frozen Discrete-Token VLMs**](https://arxiv.org/pdf/2603.13389)
+
+<span style="color:royalblue">**Ji Woo Hong** </span>, Gwanhyeong Koo, Hee Suk Yoon, Eunseop Yoon, SooHwan Eom, Qi Dai, Chong Luo, Chang D. Yoo
+
+*Neural Information Processing Systems (**NeurIPS**), 2026*
+
+[[Project Page]](https://jiwoohong93.github.io/dcdd/)
+
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div class="badge">ICML 2026</div><img src='images/icml2026.png' alt="sym" width="100%"></div>
+<div class='paper-box-text' markdown="1">
+
+[**C14**] [**Decomposed On-Policy Distillation for Vision-Language Reasoning: Steering Gradients for Visual Grounding**](https://arxiv.org/pdf/2606.00564)
+
+Hee Suk Yoon, Eunseop Yoon, Jaehyun Jang, SooHwan Eom, <span style="color:royalblue">**Ji Woo Hong** </span>, Mark A. Hasegawa-Johnson, Qi Dai, Chong Luo, Chang D. Yoo
+
+*International Conference on Machine Learning (**ICML**), 2026, <span style="color:#8B0000">**Spotlight (536/23918=2.2%)**</span>*
+
+[[code]](https://github.com/hee-suk-yoon/Decomposed_OPD)
+
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div class="badge">CVPR 2026</div><img src='images/cvpr2026.jpg' alt="sym" width="100%"></div>
+<div class='paper-box-text' markdown="1">
+
+[**C13**] [**PDCR: Perception-Decomposed Confidence Reward for Vision-Language Reasoning**](https://arxiv.org/pdf/2605.13467)
+
+Hee Suk Yoon, Eunseop Yoon, <span style="color:royalblue">**Ji Woo Hong** </span>, SooHwan Eom, Gwanhyeong Koo, Mark A. Hasegawa-Johnson, Qi Dai, Chong Luo, Chang D. Yoo
+
+*Computer Vision and Pattern Recognition (**CVPR**), 2026*
+
+[[code]](https://github.com/hee-suk-yoon/PDCR)
+
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div class="badge">ICLR 2026</div><img src='images/iclr2026.jpg' alt="sym" width="100%"></div>
+<div class='paper-box-text' markdown="1">
+
+[**C12**] [**A Hidden Semantic Bottleneck in Conditional Embeddings of Diffusion Transformers**](https://arxiv.org/pdf/2602.21596)
+
+Trung X. Pham, Kang Zhang, <span style="color:royalblue">**Ji Woo Hong** </span>, Chang D. Yoo
+
+*International Conference on Learning Representations (**ICLR**), 2026*
+
+[[OpenReview]](https://openreview.net/forum?id=FetaeuGsEs)
+
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div class="badge">ICCV 2025</div><img src='images/iccv2025_1.png' alt="sym" width="100%"></div>
+<div class='paper-box-text' markdown="1">
+
+[**C11**] [**Occlusion-robust Stylization for Drawing-based 3D Animation**](https://arxiv.org/pdf/2508.00398)
+
+Sunjae Yoon, Gwanhyeong Koo, Younghwan Lee, <span style="color:royalblue">**Ji Woo Hong** </span>, Chang D. Yoo
+
+*International Conference on Computer Vision (**ICCV**), 2025*
+
+[[Project Page]](https://dbstjswo505.github.io/Drawing-based-3D-Animation-page/)
+
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div class="badge">ICCV 2025</div><img src='images/iccv2025_2.png' alt="sym" width="100%"></div>
+<div class='paper-box-text' markdown="1">
+
+[**C10**] [**TARO: Timestep-Adaptive Representation Alignment with Onset-Aware Conditioning for Synchronized Video-to-Audio Synthesis**](https://arxiv.org/pdf/2504.05684)
+
+Tri Ton, <span style="color:royalblue">**Ji Woo Hong** </span>, Chang D. Yoo
+
+*International Conference on Computer Vision (**ICCV**), 2025*
+
+[[Project Page]](https://triton99.github.io/taro-site/)
+
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div class="badge">ICML 2025</div><img src='images/icml2025.png' alt="sym" width="100%"></div>
+<div class='paper-box-text' markdown="1">
+
+[**C9**] [**FlowDrag: 3D-aware Drag-based Image Editing with Mesh-guided Deformation Vector Flow Fields**](https://arxiv.org/pdf/2507.08285)
+
+Gwanhyeong Koo, Sunjae Yoon, Younghwan Lee, <span style="color:royalblue">**Ji Woo Hong** </span>, Chang D. Yoo
+
+*International Conference on Machine Learning (**ICML**), 2025, <span style="color:#8B0000">**Spotlight (313/12107=2.6%)**</span>*
+
+[[Project Page]](https://kookie12.github.io/FlowDrag-Projecct-Page/)
+
+</div>
+</div>
 
 
 <div class='paper-box'><div class='paper-box-image'><div class="badge">CVPR 2025</div><img src='images/cvpr2025.png' alt="sym" width="100%"></div>
 <div class='paper-box-text' markdown="1">
 
-[**C8**] [**ITA-MDT:Image-Timestep-Adaptive Masked Diffusion Transformer Framework for Image-Based Virtual Try-On**](https://arxiv.org/pdf/2503.20418)
+<i class="fas fa-star" style="color:#e6a700;" title="Selected publication"></i> [**C8**] [**ITA-MDT:Image-Timestep-Adaptive Masked Diffusion Transformer Framework for Image-Based Virtual Try-On**](https://arxiv.org/pdf/2503.20418)
 
 <span style="color:royalblue">**Ji Woo Hong** </span>, Tri Ton, Trung X. Pham, Gwanhyeong Koo, Sunjae Yoon, Chang D. Yoo
 
@@ -231,10 +364,32 @@ Sunjae Yoon *, Dahyun Kim *, <span style="color:royalblue">**Ji Woo Hong** </spa
 
 
 
+# Work Experience
+
+<span class='anchor' id='work-experience'></span>
+
+<div style="display:flex; align-items:center; flex-wrap:wrap; padding:1em 0;">
+<div style="flex:0 0 90px; display:flex; justify-content:center;">
+<img src='images/microsoft.svg' alt="Microsoft" style="width:52px;">
+</div>
+<div style="flex:1; padding-left:1em; min-width:240px;" markdown="1">
+
+**Research Intern** @ [Microsoft Research Asia (MSRA)](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) — Visual Computing Group
+
+<span style="color:gray;">*Jul. 2025 - Dec. 2025 · Beijing, China*</span>
+
+Advisors: [Chong Luo](https://www.microsoft.com/en-us/research/people/cluo/) and [Qi Dai](https://www.microsoft.com/en-us/research/people/qid)
+
+</div>
+</div>
+
+
 # Awards
 
 <span class='anchor' id='awards'></span>
 
+- *Oct. 2026* CVPR 2026 Outstanding Reviewer.
+- *May 2026* ICML 2026 Gold Reviewer.
 - *Oct. 2024* 1st place winner of the '2nd Seoul National University Bundang Hospital (SNUBH) Datathon.'
 - *Nov. 2023* Winner of Best Paper Award, Winter Conference of Korean Artificial Intelligence Association (KAIA). 
 
@@ -266,14 +421,14 @@ __Michigan State University (MSU)__
 
 <span class='anchor' id='projects'></span>
 
+- __KAIST AX Deep Tech Bridge Center (Operator)__
+
+&emsp;&emsp;&emsp;IITP grant funded by the Korea Government (MSIT): *Jul. 2026 - present*
+
+
 - __Development and Study of AI Technologies to Inexpensively Conform to Evolving Policy on Ethics (Operator)__
 
-&emsp;&emsp;&emsp;IITP grant funded by the Korea Government (MSIT): *Mar. 2022 - present*
-
-
-- __Development of Causal AI through Video Understanding and Reinforcement Learning, and Its Applications to Real Environments (Supporter)__
-
-&emsp;&emsp;&emsp;IITP grant funded by the Korea Government (MSIT): *Mar. 2021 - present*
+&emsp;&emsp;&emsp;IITP grant funded by the Korea Government (MSIT): *Mar. 2022 - Dec. 2026*
 
 
 - __Development of framework for analyzing, detecting, mitigating of bias in AI model and training data (Operator)__
@@ -285,9 +440,11 @@ __Michigan State University (MSU)__
 
 <span class='anchor' id='reviewer'></span>
 
-- __Conference on Computer Vision and Pattern Recognition (CVPR)__: *2025*
+- __Conference on Computer Vision and Pattern Recognition (CVPR)__: *2025, 2026*
 - __International Conference on Computer Vision (ICCV)__: *2025*
 - __European Conference on Computer Vision (ECCV)__: *2024*
+- __Conference on Neural Information Processing Systems (NeurIPS)__: *2026*
+- __International Conference on Machine Learning (ICML)__: *2026*
 - __International Conference on Acoustics, Speech & Signal Processing (ICASSP)__: *2023, 2024*
 
 # Teaching Assistant
