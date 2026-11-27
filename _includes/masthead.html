@@ -12,5 +12,38 @@
         <ul class="hidden-links hidden"></ul>
       </nav>
     </div>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"><i class="fas fa-moon" aria-hidden="true"></i></button>
+    <script>
+      (function () {
+        var root = document.documentElement;
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) { return; }
+        var icon = btn.querySelector('i');
+        function sync() {
+          var dark = root.getAttribute('data-theme') === 'dark';
+          icon.className = dark ? 'fas fa-sun' : 'fas fa-moon';
+          btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+        }
+        btn.addEventListener('click', function () {
+          var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+          root.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          sync();
+        });
+        if (window.matchMedia) {
+          var mq = window.matchMedia('(prefers-color-scheme: dark)');
+          var follow = function (e) {
+            var saved = null;
+            try { saved = localStorage.getItem('theme'); } catch (err) {}
+            if (saved !== 'dark' && saved !== 'light') {
+              root.setAttribute('data-theme', e.matches ? 'dark' : 'light');
+              sync();
+            }
+          };
+          if (mq.addEventListener) { mq.addEventListener('change', follow); } else if (mq.addListener) { mq.addListener(follow); }
+        }
+        sync();
+      })();
+    </script>
   </div>
 </div>

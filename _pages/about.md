@@ -38,20 +38,27 @@ My research interest includes neural machine translation and computer vision. I 
 
 - *Oct. 2026*: &nbsp; Recognized as an __Outstanding Reviewer__ for CVPR 2026.
 - *Sep. 2026*: &nbsp; One paper accepted to __NeurIPS 2026__.
+- *Jul. 2026*: &nbsp; Became __Lead Project Coordinator__ of the KAIST AX Deep Tech Bridge Center.
 - *May 2026*: &nbsp; Recognized as a __Gold Reviewer__ for ICML 2026.
 - *May 2026*: &nbsp; One paper accepted to __ICML 2026__ (__Spotlight__).
 - *Feb. 2026*: &nbsp; One paper accepted to __CVPR 2026__.
 - *Jan. 2026*: &nbsp; One paper accepted to __ICLR 2026__.
+- *Jul. 2025*: &nbsp; Started a research internship at __Microsoft Research Asia (MSRA)__, Beijing.
 - *Jun. 2025*: &nbsp; Two papers accepted to __ICCV 2025__.
 - *May 2025*: &nbsp; One paper accepted to __ICML 2025__ (__Spotlight__).
 - *Feb. 2025*: &nbsp; One paper accepted to __CVPR 2025__.
 - *Oct. 2024*: &nbsp; __1st place winner__ of the '2nd Seoul National University Bundang Hospital (SNUBH) Datathon'.
 - *Jun. 2024*: &nbsp; Two papers accepted to __ECCV 2024__.
-
+- *Apr. 2024*: &nbsp; One paper accepted to the __CVPR 2024 Workshop__ (OpenSUN3D).
+- *Jan. 2024*: &nbsp; One paper published in __IEEE Access__.
+- *Nov. 2023*: &nbsp; __Best Paper Award__ at the Winter Conference of Korean Artificial Intelligence Association (KAIA).
+- *Oct. 2023*: &nbsp; One paper published in __IEEE Access__.
+- *Apr. 2023*: &nbsp; One paper published in __IEEE Access__.
+- *Feb. 2023*: &nbsp; One paper accepted to __ICASSP 2023__ (__Oral__).
 </div>
 
 <!-- Only the 5 most recent news items are shown; older ones fold under the button. Add new items at the top of the list. -->
-<button id="news-toggle" style="display:none;background:none;border:1px solid #00369f;color:#00369f;border-radius:4px;padding:3px 12px;cursor:pointer;font-size:0.85em;">Show more ▼</button>
+<button id="news-toggle" class="news-toggle" style="display:none;">Show more ▼</button>
 
 <script>
 (function () {
@@ -75,7 +82,7 @@ My research interest includes neural machine translation and computer vision. I 
 
 <span class='anchor' id='publications'></span>
 
-[*] equal contribution &nbsp;·&nbsp; <i class="fas fa-star" style="color:#e6a700;"></i> selected publications
+<i class="fas fa-star" style="color:#e6a700;"></i> selected publications &nbsp;·&nbsp; [*] equal contribution
 
 
 <div class='paper-box'><div class='paper-box-image'><div class="badge">NeurIPS 2026</div><img src='images/neurips2026.png' alt="sym" width="100%"></div>
@@ -83,7 +90,7 @@ My research interest includes neural machine translation and computer vision. I 
 
 <i class="fas fa-star" style="color:#e6a700;" title="Selected publication"></i> [**C15**] [**Logit-Conditioned Diffusion Decoding for Frozen Discrete-Token VLMs**](https://arxiv.org/pdf/2603.13389)
 
-<span style="color:royalblue">**Ji Woo Hong** </span>, Gwanhyeong Koo, Hee Suk Yoon, Eunseop Yoon, SooHwan Eom, Qi Dai, Chong Luo, Chang D. Yoo
+<span class="me">**Ji Woo Hong** </span>, Gwanhyeong Koo, Hee Suk Yoon, Eunseop Yoon, SooHwan Eom, Qi Dai, Chong Luo, Chang D. Yoo
 
 *Neural Information Processing Systems (**NeurIPS**), 2026*
 
@@ -98,9 +105,9 @@ My research interest includes neural machine translation and computer vision. I 
 
 [**C14**] [**Decomposed On-Policy Distillation for Vision-Language Reasoning: Steering Gradients for Visual Grounding**](https://arxiv.org/pdf/2606.00564)
 
-Hee Suk Yoon, Eunseop Yoon, Jaehyun Jang, SooHwan Eom, <span style="color:royalblue">**Ji Woo Hong** </span>, Mark A. Hasegawa-Johnson, Qi Dai, Chong Luo, Chang D. Yoo
+Hee Suk Yoon, Eunseop Yoon, Jaehyun Jang, SooHwan Eom, <span class="me">**Ji Woo Hong** </span>, Mark A. Hasegawa-Johnson, Qi Dai, Chong Luo, Chang D. Yoo
 
-*International Conference on Machine Learning (**ICML**), 2026, <span style="color:#8B0000">**Spotlight (536/23918=2.2%)**</span>*
+*International Conference on Machine Learning (**ICML**), 2026, <span class="hl">**Spotlight (536/23918=2.2%)**</span>*
 
 [[code]](https://github.com/hee-suk-yoon/Decomposed_OPD)
 
@@ -113,7 +120,7 @@ Hee Suk Yoon, Eunseop Yoon, Jaehyun Jang, SooHwan Eom, <span style="color:royalb
 
 [**C13**] [**PDCR: Perception-Decomposed Confidence Reward for Vision-Language Reasoning**](https://arxiv.org/pdf/2605.13467)
 
-Hee Suk Yoon, Eunseop Yoon, <span style="color:royalblue">**Ji Woo Hong** </span>, SooHwan Eom, Gwanhyeong Koo, Mark A. Hasegawa-Johnson, Qi Dai, Chong Luo, Chang D. Yoo
+Hee Suk Yoon, Eunseop Yoon, <span class="me">**Ji Woo Hong** </span>, SooHwan Eom, Gwanhyeong Koo, Mark A. Hasegawa-Johnson, Qi Dai, Chong Luo, Chang D. Yoo
 
 *Computer Vision and Pattern Recognition (**CVPR**), 2026*
 
@@ -128,7 +135,7 @@ Hee Suk Yoon, Eunseop Yoon, <span style="color:royalblue">**Ji Woo Hong** </span
 
 [**C12**] [**A Hidden Semantic Bottleneck in Conditional Embeddings of Diffusion Transformers**](https://arxiv.org/pdf/2602.21596)
 
-Trung X. Pham, Kang Zhang, <span style="color:royalblue">**Ji Woo Hong** </span>, Chang D. Yoo
+Trung X. Pham, Kang Zhang, <span class="me">**Ji Woo Hong** </span>, Chang D. Yoo
 
 *International Conference on Learning Representations (**ICLR**), 2026*
 
@@ -143,7 +150,7 @@ Trung X. Pham, Kang Zhang, <span style="color:royalblue">**Ji Woo Hong** </span>
 
 [**C11**] [**Occlusion-robust Stylization for Drawing-based 3D Animation**](https://arxiv.org/pdf/2508.00398)
 
-Sunjae Yoon, Gwanhyeong Koo, Younghwan Lee, <span style="color:royalblue">**Ji Woo Hong** </span>, Chang D. Yoo
+Sunjae Yoon, Gwanhyeong Koo, Younghwan Lee, <span class="me">**Ji Woo Hong** </span>, Chang D. Yoo
 
 *International Conference on Computer Vision (**ICCV**), 2025*
 
@@ -158,7 +165,7 @@ Sunjae Yoon, Gwanhyeong Koo, Younghwan Lee, <span style="color:royalblue">**Ji W
 
 [**C10**] [**TARO: Timestep-Adaptive Representation Alignment with Onset-Aware Conditioning for Synchronized Video-to-Audio Synthesis**](https://arxiv.org/pdf/2504.05684)
 
-Tri Ton, <span style="color:royalblue">**Ji Woo Hong** </span>, Chang D. Yoo
+Tri Ton, <span class="me">**Ji Woo Hong** </span>, Chang D. Yoo
 
 *International Conference on Computer Vision (**ICCV**), 2025*
 
@@ -173,9 +180,9 @@ Tri Ton, <span style="color:royalblue">**Ji Woo Hong** </span>, Chang D. Yoo
 
 [**C9**] [**FlowDrag: 3D-aware Drag-based Image Editing with Mesh-guided Deformation Vector Flow Fields**](https://arxiv.org/pdf/2507.08285)
 
-Gwanhyeong Koo, Sunjae Yoon, Younghwan Lee, <span style="color:royalblue">**Ji Woo Hong** </span>, Chang D. Yoo
+Gwanhyeong Koo, Sunjae Yoon, Younghwan Lee, <span class="me">**Ji Woo Hong** </span>, Chang D. Yoo
 
-*International Conference on Machine Learning (**ICML**), 2025, <span style="color:#8B0000">**Spotlight (313/12107=2.6%)**</span>*
+*International Conference on Machine Learning (**ICML**), 2025, <span class="hl">**Spotlight (313/12107=2.6%)**</span>*
 
 [[Project Page]](https://kookie12.github.io/FlowDrag-Projecct-Page/)
 
@@ -188,7 +195,7 @@ Gwanhyeong Koo, Sunjae Yoon, Younghwan Lee, <span style="color:royalblue">**Ji W
 
 <i class="fas fa-star" style="color:#e6a700;" title="Selected publication"></i> [**C8**] [**ITA-MDT:Image-Timestep-Adaptive Masked Diffusion Transformer Framework for Image-Based Virtual Try-On**](https://arxiv.org/pdf/2503.20418)
 
-<span style="color:royalblue">**Ji Woo Hong** </span>, Tri Ton, Trung X. Pham, Gwanhyeong Koo, Sunjae Yoon, Chang D. Yoo
+<span class="me">**Ji Woo Hong** </span>, Tri Ton, Trung X. Pham, Gwanhyeong Koo, Sunjae Yoon, Chang D. Yoo
 
 *Computer Vision and Pattern Recognition (**CVPR**), 2025*
 
@@ -204,7 +211,7 @@ Gwanhyeong Koo, Sunjae Yoon, Younghwan Lee, <span style="color:royalblue">**Ji W
 
 [**C7**] [**Dilutional Noise Initialization for Dilution Video Editing**](https://arxiv.org/abs/2409.13037v1)
 
-Sunjae Yoon, Gwanhyeong Koo, <span style="color:royalblue">**Ji Woo Hong** </span>, and Chang D. Yoo
+Sunjae Yoon, Gwanhyeong Koo, <span class="me">**Ji Woo Hong** </span>, and Chang D. Yoo
 
 *European Conference on Computer Vision (**ECCV**), 2024*
 
@@ -217,7 +224,7 @@ Sunjae Yoon, Gwanhyeong Koo, <span style="color:royalblue">**Ji Woo Hong** </spa
 
 [**C6**] [**FlexiEdit: Frequency-Aware Latent Refinement for Enhanced Non-Rigid Editing**](https://arxiv.org/abs/2407.17850)
 
-Gwanhyeong Koo, Sunjae Yoon, <span style="color:royalblue">**Ji Woo Hong** </span>, and Chang D. Yoo
+Gwanhyeong Koo, Sunjae Yoon, <span class="me">**Ji Woo Hong** </span>, and Chang D. Yoo
 
 *European Conference on Computer Vision (**ECCV**), 2024*
 
@@ -230,7 +237,7 @@ Gwanhyeong Koo, Sunjae Yoon, <span style="color:royalblue">**Ji Woo Hong** </spa
 
 [**C5**] [**Zero-shot Dual-Path Integration Framework for Open-Vocabulary 3D Instance Segmentation**](https://arxiv.org/pdf/2408.08591)
 
-Tri Ton *, <span style="color:royalblue">**Ji Woo Hong** </span> *, SooHwan Eom, Jun Yeop Shim, Junyeong Kim, and Chang D. Yoo. 
+Tri Ton *, <span class="me">**Ji Woo Hong** </span> *, SooHwan Eom, Jun Yeop Shim, Junyeong Kim, and Chang D. Yoo. 
 
 *Computer Vision and Pattern Recognition Workshop (OpenSUN3D: 2nd Workshop on Open-Vocabulary 3D Scene Understanding) (**CVPRW**), 2024*
 
@@ -243,7 +250,7 @@ Tri Ton *, <span style="color:royalblue">**Ji Woo Hong** </span> *, SooHwan Eom,
 
 [**J5**] [**Causal Localization Network for Radar Human Localization with micro-Doppler signature**](https://ieeexplore.ieee.org/document/10387441)
 
-Sunjae Yoon Gwanhyeong Koo, Jun Yeop Shim, Soohwan Eom, <span style="color:royalblue">**Ji Woo Hong** </span>, Chang D. Yoo
+Sunjae Yoon Gwanhyeong Koo, Jun Yeop Shim, Soohwan Eom, <span class="me">**Ji Woo Hong** </span>, Chang D. Yoo
 
 *IEEE Access, 2024*
 
@@ -258,9 +265,9 @@ Sunjae Yoon Gwanhyeong Koo, Jun Yeop Shim, Soohwan Eom, <span style="color:royal
 
 [**C4**] [**Counterfactual Two-stage Debiasing Network for Video Corpus Moment Retrieval**](https://ieeexplore.ieee.org/document/10095182)
 
-Sunjae Yoon, <span style="color:royalblue">**Ji Woo Hong** </span>, SooHwan Eom, Hee Suk Yoon, Eunseop Yoon, Daehyeok Kim, Junyeong Kim, Chanwoo Kim, and Chang D. Yoo
+Sunjae Yoon, <span class="me">**Ji Woo Hong** </span>, SooHwan Eom, Hee Suk Yoon, Eunseop Yoon, Daehyeok Kim, Junyeong Kim, Chanwoo Kim, and Chang D. Yoo
 
-*The International Conference on Acoustics, Speech and Signal Processing (**ICASSP**), 2023, <span style="color:#8B0000">**Oral**</span>*
+*The International Conference on Acoustics, Speech and Signal Processing (**ICASSP**), 2023, <span class="hl">**Oral**</span>*
 
 </div>
 </div>
@@ -271,7 +278,7 @@ Sunjae Yoon, <span style="color:royalblue">**Ji Woo Hong** </span>, SooHwan Eom,
 
 [**J4**] [**Self-Supervised Visual Representation Learning via Residual Momentum**](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10287941)
 
-Trung X. Pham, Axi Niu, Zhang Kang, Tee Joshua Tian Jin, <span style="color:royalblue">**Ji Woo Hong** </span>, and Chang D. Yoo. 
+Trung X. Pham, Axi Niu, Zhang Kang, Tee Joshua Tian Jin, <span class="me">**Ji Woo Hong** </span>, and Chang D. Yoo. 
 
 *IEEE Access, 2023*
 
@@ -284,7 +291,7 @@ Trung X. Pham, Axi Niu, Zhang Kang, Tee Joshua Tian Jin, <span style="color:roya
 
 [**J3**] [**Joint Path Alignment Framework for 3D Human Pose and Shape Estimation from Video**](https://ieeexplore.ieee.org/document/10109716)
 
-<span style="color:royalblue">**Ji Woo Hong** </span>, Sunjae Yoon, Junyeong Kim, and Chang D. Yoo  
+<span class="me">**Ji Woo Hong** </span>, Sunjae Yoon, Junyeong Kim, and Chang D. Yoo  
 
 *IEEE Access, 2023*
 
@@ -299,7 +306,7 @@ Trung X. Pham, Axi Niu, Zhang Kang, Tee Joshua Tian Jin, <span style="color:roya
 
 [[code]](https://github.com/dbstjswo505/SQuiDNet)
 
-Sunjae Yoon, <span style="color:royalblue">**Ji Woo Hong** </span>, Eunseop Yoon, Dahyun Kim , Junyeong Kim, Hee Suk Yoon, and Chang D. Yoo
+Sunjae Yoon, <span class="me">**Ji Woo Hong** </span>, Eunseop Yoon, Dahyun Kim , Junyeong Kim, Hee Suk Yoon, and Chang D. Yoo
 
 *European Conference on Computer Vision (**ECCV**), 2022*
 
@@ -312,9 +319,9 @@ Sunjae Yoon, <span style="color:royalblue">**Ji Woo Hong** </span>, Eunseop Yoon
 
 [**C2**] [**SEMANTIC ASSOCIATION NETWORK FOR VIDEO CORPUS MOMENT RETRIEVAL**](https://ieeexplore.ieee.org/document/9747523) 
 
-Dahyun Kim *, Sunjae Yoon *, <span style="color:royalblue">**Ji Woo Hong** </span>, and Chang D. Yoo
+Dahyun Kim *, Sunjae Yoon *, <span class="me">**Ji Woo Hong** </span>, and Chang D. Yoo
 
-*The International Conference on Acoustics, Speech and Signal Processing (**ICASSP**), 2022. <span style="color:#8B0000">**Oral**</span>*
+*The International Conference on Acoustics, Speech and Signal Processing (**ICASSP**), 2022. <span class="hl">**Oral**</span>*
 
 </div>
 </div>
@@ -325,7 +332,7 @@ Dahyun Kim *, Sunjae Yoon *, <span style="color:royalblue">**Ji Woo Hong** </spa
 
 [**J2**] [**CE-BART: Cause-and-Effect BART for Visual Comonsense Generation**](https://www.mdpi.com/1424-8220/22/23/9399)
 
-Junyeong Kim, <span style="color:royalblue">**Ji Woo Hong** </span>, Sunjae Yoon, and Chang D. Yoo  
+Junyeong Kim, <span class="me">**Ji Woo Hong** </span>, Sunjae Yoon, and Chang D. Yoo  
 
 *MDPI Sensors, 2022*
 
@@ -340,7 +347,7 @@ Junyeong Kim, <span style="color:royalblue">**Ji Woo Hong** </span>, Sunjae Yoon
 
 [[code]](https://github.com/dbstjswo505/DSDA)
 
-Sunjae Yoon, Dahyun Kim, <span style="color:royalblue">**Ji Woo Hong** </span>, and Chang D. Yoo
+Sunjae Yoon, Dahyun Kim, <span class="me">**Ji Woo Hong** </span>, and Chang D. Yoo
 
 *MDPI Sensors, 2022*
 
@@ -355,7 +362,7 @@ Sunjae Yoon, Dahyun Kim, <span style="color:royalblue">**Ji Woo Hong** </span>, 
 
 [[code]](https://github.com/dbstjswo505/WMRN)
 
-Sunjae Yoon *, Dahyun Kim *, <span style="color:royalblue">**Ji Woo Hong** </span> , Junyeong Kim, Kookhoi Kim and Chang D. Yoo
+Sunjae Yoon *, Dahyun Kim *, <span class="me">**Ji Woo Hong** </span> , Junyeong Kim, Kookhoi Kim and Chang D. Yoo
 
 *International Conference on Image Processing (**ICIP**), 2021*
 
@@ -376,7 +383,7 @@ Sunjae Yoon *, Dahyun Kim *, <span style="color:royalblue">**Ji Woo Hong** </spa
 
 **Research Intern** @ [Microsoft Research Asia (MSRA)](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) — Visual Computing Group
 
-<span style="color:gray;">*Jul. 2025 - Dec. 2025 · Beijing, China*</span>
+<span class="muted">*Jul. 2025 - Dec. 2025 · Beijing, China*</span>
 
 Advisors: [Chong Luo](https://www.microsoft.com/en-us/research/people/cluo/) and [Qi Dai](https://www.microsoft.com/en-us/research/people/qid)
 
@@ -421,17 +428,17 @@ __Michigan State University (MSU)__
 
 <span class='anchor' id='projects'></span>
 
-- __KAIST AX Deep Tech Bridge Center (Operator)__
+- __KAIST AX Deep Tech Bridge Center (Lead Project Coordinator)__
 
 &emsp;&emsp;&emsp;IITP grant funded by the Korea Government (MSIT): *Jul. 2026 - present*
 
 
-- __Development and Study of AI Technologies to Inexpensively Conform to Evolving Policy on Ethics (Operator)__
+- __Development and Study of AI Technologies to Inexpensively Conform to Evolving Policy on Ethics (Lead Project Coordinator)__
 
 &emsp;&emsp;&emsp;IITP grant funded by the Korea Government (MSIT): *Mar. 2022 - Dec. 2026*
 
 
-- __Development of framework for analyzing, detecting, mitigating of bias in AI model and training data (Operator)__
+- __Development of framework for analyzing, detecting, mitigating of bias in AI model and training data (Lead Project Coordinator)__
 
 &emsp;&emsp;&emsp; IITP grant funded by the Korea Government (MSIT): *Jan. 2021 – Dec. 2022*
 
