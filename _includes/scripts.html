@@ -1,4 +1,48 @@
 <script src="assets/js/main.min.js"></script>
 
+<script>
+  (function () {
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        return navigator.clipboard.writeText(text);
+      }
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        if (ok) { resolve(); } else { reject(); }
+      });
+    }
+    function flash(el, ok) {
+      var label = el.querySelector('.copy-email__label');
+      var icon = el.querySelector('i');
+      if (el._copyTimer) { clearTimeout(el._copyTimer); }
+      if (label) { label.textContent = ok ? 'Copied!' : el.getAttribute('data-email'); }
+      if (icon && ok) { icon.className = 'fas fa-fw fa-check'; }
+      el._copyTimer = setTimeout(function () {
+        if (label) { label.textContent = el.getAttribute('data-email'); }
+        if (icon) { icon.className = 'fas fa-fw fa-envelope'; }
+      }, 1500);
+    }
+    function activate(el) {
+      copyText(el.getAttribute('data-email')).then(function () { flash(el, true); }, function () { flash(el, false); });
+    }
+    var links = document.querySelectorAll('.copy-email');
+    Array.prototype.forEach.call(links, function (el) {
+      el.addEventListener('click', function (e) { e.preventDefault(); activate(el); });
+      el.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); activate(el); }
+      });
+    });
+  })();
+</script>
+
 {% include analytics.html %}
 {% include fetch_google_scholar_stats.html %}
