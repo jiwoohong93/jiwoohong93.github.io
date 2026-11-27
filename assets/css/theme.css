@@ -31,6 +31,9 @@
   .sidebar .author__urls li { font-size: 0.9em; }
 }
 
+/* Email link in the sidebar: click copies the address */
+.copy-email { cursor: pointer; }
+
 /* Theme switch in the top bar */
 .masthead__inner-wrap { position: relative; }
 .masthead__menu { margin-right: 2.75em; }
