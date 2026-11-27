@@ -383,7 +383,7 @@ Sunjae Yoon *, Dahyun Kim *, <span class="me">**Ji Woo Hong** </span> , Junyeong
 
 **Research Intern** @ [Microsoft Research Asia (MSRA)](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) — Visual Computing Group
 
-<span class="muted">*Jul. 2025 - Dec. 2025 · Beijing, China*</span>
+*Jul. 2025 - Dec. 2025 · Beijing, China*
 
 Advisors: [Chong Luo](https://www.microsoft.com/en-us/research/people/cluo/) and [Qi Dai](https://www.microsoft.com/en-us/research/people/qid)
 
